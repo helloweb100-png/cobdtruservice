@@ -158,6 +158,12 @@ h3{font-size:1.35rem;line-height:1.1}
 .hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
 .hero-cta .btn{flex:1 1 230px}
 .micro{margin-top:20px;color:var(--on-d-m);font-size:.68rem}
+.hero-info{display:flex;flex-wrap:wrap;gap:14px 40px;margin-top:28px;padding:16px 0 0;border-top:1px solid var(--ln-d)}
+.hero-info li{display:grid;gap:4px}
+.hero-info .mono{color:var(--amber);font-size:.68rem}
+.hero-info b{font-family:var(--f-t);font-stretch:112%;font-weight:800;font-size:1.15rem;line-height:1.25;color:#fff;letter-spacing:-.01em}
+.hero-info a{display:inline-block}
+.hero-info a:hover b{color:var(--amber)}
 .hero-vis{position:relative;height:340px}
 .bld-tilt{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .25s ease-out}
 .bld-tilt svg{width:100%;height:100%;overflow:visible}
@@ -409,6 +415,8 @@ h3{font-size:1.35rem;line-height:1.1}
 .tel{font-family:var(--f-t);font-stretch:112%;font-weight:800;font-size:1.7rem;color:#fff}
 .nota{color:var(--on-d-m);font-size:.9rem}
 .nota a{color:var(--amber);text-decoration:underline}
+.ccard .nota+.mono{margin-top:12px}
+.zona{font-family:var(--f-t);font-stretch:112%;font-weight:800;font-size:1.15rem;line-height:1.3;color:#fff}
 .qform{padding:24px 20px;position:relative}
 .qprog{height:4px;background:rgba(140,180,235,.2);border-radius:4px;overflow:hidden;margin-bottom:16px}
 .qprog i{display:block;height:100%;background:var(--amber);width:33.33%;transition:width .5s var(--ease)}
