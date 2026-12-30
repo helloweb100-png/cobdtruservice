@@ -1,4 +1,4 @@
-/* Cobdtru Service — «Del plano a la llave». JS puro + anime.js 3.2.2 (solo conteos, con respaldo). */
+/* Construservice — «Del plano a la llave». JS puro + anime.js 3.2.2 (solo conteos, con respaldo). */
 "use strict";
 
 /* Único lugar donde vive el número de WhatsApp (formato 52 + 10 dígitos). Vacío = se ocultan botón y envío. */
@@ -11,7 +11,7 @@ const WHATSAPP_NUMBER = "525612922152";
   const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const fine = window.matchMedia("(hover:hover) and (pointer:fine)").matches;
-  const safe = (fn) => { try { fn(); } catch (e) { if (window.console) console.warn("[cobdtru]", e); } };
+  const safe = (fn) => { try { fn(); } catch (e) { if (window.console) console.warn("[construservice]", e); } };
   const waUrl = (t) => "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(t);
   const rand = (a, b) => a + Math.random() * (b - a);
   const irand = (a, b) => Math.floor(rand(a, b + 1));
